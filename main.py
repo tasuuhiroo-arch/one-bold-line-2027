@@ -5,6 +5,7 @@ Writes the single bold prediction line to entry.txt.
 
 import os
 
+# One line, one claim, checkable when December 2027 arrives.
 ENTRY_TEXT = 'By December 2027, AI agents holding their own crypto wallets will settle more machine-to-machine payments on-chain every day than all human DeFi users combined.'
 
 
