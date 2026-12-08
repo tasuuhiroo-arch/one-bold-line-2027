@@ -1,3 +1,8 @@
+"""Entry for the make.fun bounty "One Bold Line: Crypto and AI Predictions for 2027".
+
+Writes the single bold prediction line to entry.txt.
+"""
+
 import os
 
 ENTRY_TEXT = 'By December 2027, AI agents holding their own crypto wallets will settle more machine-to-machine payments on-chain every day than all human DeFi users combined.'
